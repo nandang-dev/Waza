@@ -13,6 +13,9 @@ Run as: python3 skills/check/scripts/audit_signals.py --root <path>
 
 from __future__ import annotations
 
+import utils.http_session
+import utils.transport
+import utils.session
 import argparse
 import json
 import os
